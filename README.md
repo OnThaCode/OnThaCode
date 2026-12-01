@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @OnThaCode
-- 👀 I’m interested in ...Generative and Agentic Ai, Front End Web Development, hardcore!
-- 🌱 I’m currently learning ...Ai Automation at TripleTen!
+- 👀 I’m interested in ...Generative and Agentic AI.
 - 💞️ I’m looking to collaborate on ...billion dollar business ideas!
-- 📫 How to reach me... immaculateleila202@gmail.com
+- 📫 How to reach me... reltentlss.automate@gmail.com
 
 <!---
 OnThaCode/OnThaCode is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
